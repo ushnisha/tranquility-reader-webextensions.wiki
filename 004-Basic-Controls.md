@@ -1,10 +1,10 @@
-Click any blank/empty area on a transformed page in the Tranquility Reader view and you will see the following controls (displayed for 10 seconds before they are automatically hidden once again):
+Click on any blank/empty area of a transformed page in the Tranquility Reader view and you will see the following controls (displayed for 10 seconds before they are automatically hidden once again):
 
 [[screenshots/004_tranquility_basic_controls_1.png]]
 
 ***
 
-At the top right corner of the transformed page, you will see up-to three icons:
+At the top right corner of the transformed page, you will see up to three icons:
 
 1. A gear icon; clicking on this will take you to the Tranquility Reader options page where you can customize the extension options
 
