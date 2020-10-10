@@ -1,0 +1,17 @@
+Currently three keyboard shortcuts are provided with the extension.  To access the default settings, go to "about:addons" and click on the "gear" icon next to `Manage Your Extensions` and select `Manage Extension Shortcuts`.  The following screenshots shows you how this looks:
+
+[[screenshots/020_tranquility_manage_extension_shortcuts.png]]
+
+You are presented with the Tranquility specific shortcuts as shown below:
+
+[[screenshots/021_tranquility_extension_shortcuts.png]]
+
+Note that your screen may look different either because some other extension are installed.  In addition, some of the Tranquility Reader related shortcut values may be empty or non-functional if they conflict with other extensions already installed, or any shortcuts that may be assigned for browser functionality in the future.
+
+The three default shortcuts available are to:
+
+1. Run Tranquility Reader to transform the current page: `Ctrl+Alt+T`; this is the keyboard alternative to clicking on the browser toolbar icon
+
+2. Show Tranquility Preferences: `Ctrl+Alt+J`; this will take you to the options/preferences/settings view.  This is the alternative to clicking on the "gear" icon on the top right corner of the page in the transformed view or navigating to the extension settings through "about:addons"
+
+3. Show Tranquility Offline Pages: `Ctrl+Alt+K`; this will open a new tab with the offline pages/links available for reading.  This is a very fast way to get to articles you have saved for reading later; you don't need to transform any page and click on the (+) control or navigate to the settings page and click on the `View` button!
