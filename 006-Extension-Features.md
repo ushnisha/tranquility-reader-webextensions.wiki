@@ -79,8 +79,26 @@ For example, with our sample page shown in earlier wiki pages, you will see:
 
 ### `Read Later` & `Offline Links`:
 
-To save a page to your browser profile for retrieving and reading at a later time, click on the (+) control at the bottom right corner of the tranformed page and click on the `Read Later` button.  The transformed page is saved.  To access the saved page, click on the (+) control, and then click on `Offline Links` and you will see a pop-up with the pages saved for reading later; for example:
+To save a page to your browser profile for retrieving and reading at a later time, click on the (+) control at the bottom right corner of the transformed page and click on the `Read Later` button.  The transformed page is saved.  To access the saved page, click on the (+) control, and then click on `Offline Links` and you will see a pop-up with the pages saved for reading later; for example:
 
 [[screenshots/017_tranquility_offline_links.png]]
 
 Note that there are two saved pages in the above screenshot.  The first page was saved when we added an annotation/note in the example earlier in the wiki.  Whenever you add a note, the transformed page is automatically saved for reading later.  The second link was created by explicitly clicking on the `Read Later` button.  To access a saved page, simply click on the corresponding link. To delete a saved page, simply click on the red color `x` icon before the link.  To revert to the transformed page, simply click anywhere on the empty body to dismiss the pop-up with the saved pages.  These saved pages are available across browser restarts.
+
+Note that this workflow is available to access offline pages only when you have transformed a page through the extension.  If you want to access your offline pages without having run the extension on any webpage, the steps are outlined in `Exporting & Importing Offline Links` below.
+
+***
+
+### `Exporting & Importing Offline Links`:
+
+Navigate to the options/settings/preferences page for the extension:
+
+[[screenshots/018_tranquility_view_export_import.png]]
+
+Under `View/Export/Import Offline Pages`, click on the `Export` button to save the offline pages to a json file.  The default file name format is "tranquility_export_data_<YYYYMMDD>_<HHMISS>.json".  Save it to a folder of your choice.
+
+To import a saved json file into a new instance of the browser (or a different computer), click on the `Import` button and select the appropriate json file saved by following the export steps above.
+
+To view the offline pages, click on the `View` button.  The offline links will open in a new tab:
+
+[[screenshots/019_tranquility_view_pages_offline.png]]
