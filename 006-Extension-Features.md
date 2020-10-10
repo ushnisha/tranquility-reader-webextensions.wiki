@@ -18,12 +18,41 @@ In this wiki page, we will take a detailed look at some of the extension feature
 
 [[screenshots/008_tranquilize_selection_menu.png]]
 
-On selection the `Tranquilize Selection!` menu option, the transformed page will only contain the selected text.  For example:
+On clicking the `Tranquilize Selection!` menu option, the transformed page will only contain the selected text.  For example:
 
-[[screenshots/009_tranquilze_selection_after.png]]
+[[screenshots/009_tranquilize_selection_after.png]]
 
 
 ***
+
+`Add Note`: You can add a note/annotation to you transformed page.  Adding a note will automatically save the transformed page to you browser profile and it can be retrieved later (across browser sessions).  Typically you add a note in the transformed view.  So, first transform a page using the extension; then select a portion of text, right click, and select `Tranquility Reader -> Add Note!` from the context menu.  The following screenshot shows how the context menu item looks:
+
+[[screenshots/010_tranquility_add_note_menu.png]]
+
+On clicking the `Add Note!` context menu option, you will get a pop-up form into which you can add your note/annotation and when you are done with you note, click on the `Submit` button (or `Cancel` if you do not want to add the note/annotation).  The following screenshot show how the pop-up form looks:
+
+[[screenshots/011_tranquility_add_note_form.png]]
+
+Once a note is added, the selected text to which we attached a note/annotation is highlighted using the `Annotation Highlight Color` code specified in the extension options/preferences.  The following screenshot shows how such highlighted text looks like:
+
+[[screenshots/012_tranquility_annotation_highlighted.png]]
+
+To access your note/annotation, you simply need to click on the highlighted text.  A pop-up form will show your note.  Click anywhere on the empty body of the transformed page to close the pop-up.  The following screenshot shows how your note will look like in the popup:
+
+[[screenshots/013_tranquility_click_note_to_display.png]]
+
+You can add multiple notes to your transformed page.  A sample screenshot shows an example with two notes:
+
+[[screenshots/014_tranquility_multiple_notes.png]]
+
+To view all of your notes together, click on the (+) button/control at the right bottom of the transformed page and select `View Notes`.  The following screenshot from the `004 Basic Controls` wiki page show the `View Notes` button:
+
+[[screenshots/005_tranquility_basic_controls_2.png]]
+
+When you click on the `View Notes` button, all of your notes are collated and shown with the contextual highlighted text to which you added the note annotation.  Click anywhere on the empty body of the transformed page to close the notes view.  The following screenshot how such a popup looks:
+
+[[screenshots/015_tranquility_notes_view.png]]
+
 
 `More Links`: After clicking on the (+) control at the bottom right corner of the transformed page, click on the `More Links` button and you will see additional links (related articles etc.) that were available on the original website (but which are not a part of the main article).  For example, with our sample page shown in earlier wiki pages, you will see:
 
