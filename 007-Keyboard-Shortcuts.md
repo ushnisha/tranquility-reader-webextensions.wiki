@@ -10,7 +10,7 @@ Note that your screen may look different because some other extension are instal
 
 The three default shortcuts available are:
 
-1. Run Tranquility Reader to transform the current page: `Ctrl+Alt+T`; this is the keyboard alternative to clicking on the browser toolbar icon
+1. Run Tranquility Reader to transform the current page: `Ctrl+Alt+T`; this is the keyboard alternative to clicking on the browser toolbar icon.  Entering the same combination again on a transformed page will toggle you back to the original page -- again similar to the way clicking on the browser toolbar icon works.
 
 2. Show Tranquility Preferences: `Ctrl+Alt+J`; this will take you to the options/preferences/settings view.  This is the alternative to clicking on the "gear" icon on the top right corner of the page in the transformed view or navigating to the extension settings through "about:addons" and then navigating to the `Tranquility Reader` extension and then viewing its preferences
 
