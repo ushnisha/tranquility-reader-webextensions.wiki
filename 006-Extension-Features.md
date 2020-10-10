@@ -49,8 +49,7 @@ To access your note/annotation, you simply need to click on the highlighted text
 
 [[screenshots/013_tranquility_click_note_to_display.png]]
 
-To edit/modify your note annotation, simply click within the pop-up with you note/annotation and start editing!  Click anywhere on the empty body of the transformed page outside the note to save you changes and close the pop-up.  To delete a note, you can edit it and remove all of the text in the pop-up.  At this time, the selection to which you added the note is still highlighted.  So, to delete a note, you may want to edit it and replace the original note with something like "<deleted node>" to indicate that this note is deleted.
-
+To edit/modify your note/annotation, simply click within the pop-up and start editing!  Click anywhere on the empty body of the transformed page outside the note to save you changes and close the pop-up.  To delete a note, you can edit it and remove all of the text in the pop-up.  At this time, the selection to which you added the note is still highlighted even if you remove all of the pop-up content.
 
 You can add multiple notes to your transformed page.  A sample screenshot shows an example with two notes:
 
