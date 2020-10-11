@@ -91,16 +91,16 @@ Note that this workflow is available to access offline pages only when you have 
 
 ***
 
-### `Exporting & Importing Offline Links`:
+### `Viewing, Exporting & Importing Offline Links`:
 
 Navigate to the options/settings/preferences page for the extension:
 
 [[screenshots/018_tranquility_view_export_import.png]]
 
-Under `View/Export/Import Offline Pages`, click on the `Export` button to save the offline pages to a json file.  The default file name format is "tranquility_export_data_<YYYYMMDD>_<HHMISS>.json".  Save it to a folder of your choice.
-
-To import a saved json file into a new instance of the browser (or a different computer), click on the `Import` button and select the appropriate json file saved by following the export steps above.
-
-To view the offline pages, click on the `View` button.  The offline links will open in a new tab:
+Under `View/Export/Import Offline Pages`, to view the offline pages, click on the `View` button.  The offline links will open in a new tab:
 
 [[screenshots/019_tranquility_view_pages_offline.png]]
+
+Click on the `Export` button to save the offline pages to a json file.  The default file name format is "tranquility_export_data_YYYYMMDD_HHMISS.json".  Save it to a folder of your choice.
+
+To import a saved json file into a new instance of the browser (or a different computer), click on the `Import` button and select the appropriate json file saved by following the export steps above.
